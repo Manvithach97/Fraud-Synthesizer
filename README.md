@@ -50,7 +50,8 @@ We used the **[Credit Card Fraud Detection Dataset](https://www.kaggle.com/datas
 9 . Generate synthetic fraud data using python synthetic_data.py.
 
 10 . View outputs in synthetic_data.csv, synthetic_data_plot.html, and image folders.
-----
+
+---
 ## ⚙️ Requirements  
 Make sure you have the following dependencies installed:  
 
